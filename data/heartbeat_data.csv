@@ -1,0 +1,534 @@
+timestamp,type,message,client_count,mqtt_connected,total_wifi_networks,total_ble_devices
+2025-08-26T19:10:20.142028,heartbeat,System alive - heartbeat #1,2,True,0,0
+2025-08-26T19:10:50.148104,heartbeat,System alive - heartbeat #2,2,True,0,0
+2025-08-26T19:11:20.152293,heartbeat,System alive - heartbeat #3,2,True,0,0
+2025-08-26T19:11:50.156280,heartbeat,System alive - heartbeat #4,2,True,0,0
+2025-08-26T19:12:20.161207,heartbeat,System alive - heartbeat #5,2,True,0,0
+2025-08-26T19:12:50.164604,heartbeat,System alive - heartbeat #6,2,True,0,0
+2025-08-26T19:13:20.167686,heartbeat,System alive - heartbeat #7,2,True,0,0
+2025-08-26T19:13:50.171483,heartbeat,System alive - heartbeat #8,2,True,0,0
+2025-08-26T19:14:20.174171,heartbeat,System alive - heartbeat #9,2,True,0,0
+2025-08-26T19:14:50.176512,heartbeat,System alive - heartbeat #10,2,True,0,0
+2025-08-26T19:15:20.179189,heartbeat,System alive - heartbeat #11,2,True,0,0
+2025-08-26T19:15:50.181958,heartbeat,System alive - heartbeat #12,2,True,0,0
+2025-08-26T19:16:20.184820,heartbeat,System alive - heartbeat #13,2,True,0,0
+2025-08-26T19:16:50.187962,heartbeat,System alive - heartbeat #14,2,True,0,0
+2025-08-26T19:17:20.189943,heartbeat,System alive - heartbeat #15,2,True,0,0
+2025-08-26T19:17:50.192062,heartbeat,System alive - heartbeat #16,2,True,0,0
+2025-08-26T19:18:20.194444,heartbeat,System alive - heartbeat #17,2,True,0,0
+2025-08-26T19:18:50.196394,heartbeat,System alive - heartbeat #18,2,True,0,0
+2025-08-26T19:19:20.199123,heartbeat,System alive - heartbeat #19,2,True,0,0
+2025-08-26T19:19:50.201870,heartbeat,System alive - heartbeat #20,2,True,0,0
+2025-08-26T19:20:20.204039,heartbeat,System alive - heartbeat #21,2,True,0,0
+2025-08-26T19:20:50.206642,heartbeat,System alive - heartbeat #22,2,True,0,0
+2025-08-26T19:21:20.209263,heartbeat,System alive - heartbeat #23,2,True,0,0
+2025-08-26T19:21:50.211261,heartbeat,System alive - heartbeat #24,2,True,0,0
+2025-08-26T19:22:20.213920,heartbeat,System alive - heartbeat #25,2,True,0,0
+2025-08-26T19:22:50.217367,heartbeat,System alive - heartbeat #26,2,True,0,0
+2025-08-26T19:23:20.220381,heartbeat,System alive - heartbeat #27,2,True,0,0
+2025-08-26T19:23:50.222814,heartbeat,System alive - heartbeat #28,2,True,0,0
+2025-08-26T19:24:20.225051,heartbeat,System alive - heartbeat #29,2,True,0,0
+2025-08-26T19:24:50.227346,heartbeat,System alive - heartbeat #30,2,True,0,0
+2025-08-26T19:25:20.229150,heartbeat,System alive - heartbeat #31,2,True,0,0
+2025-08-26T19:25:50.231027,heartbeat,System alive - heartbeat #32,2,True,0,0
+2025-08-26T19:26:20.233713,heartbeat,System alive - heartbeat #33,2,True,0,0
+2025-08-26T19:26:50.236360,heartbeat,System alive - heartbeat #34,2,True,0,0
+2025-08-26T19:27:20.238822,heartbeat,System alive - heartbeat #35,2,True,0,0
+2025-08-26T19:27:50.242477,heartbeat,System alive - heartbeat #36,2,True,0,0
+2025-08-26T19:28:20.246519,heartbeat,System alive - heartbeat #37,2,True,0,0
+2025-08-26T19:28:50.249747,heartbeat,System alive - heartbeat #38,2,True,0,0
+2025-08-26T19:29:20.251844,heartbeat,System alive - heartbeat #39,2,True,0,0
+2025-08-26T19:29:50.254862,heartbeat,System alive - heartbeat #40,2,True,0,0
+2025-08-26T19:30:20.261139,heartbeat,System alive - heartbeat #41,2,True,0,0
+2025-08-26T19:30:50.265271,heartbeat,System alive - heartbeat #42,2,True,0,0
+2025-08-26T19:31:20.268780,heartbeat,System alive - heartbeat #43,2,True,0,0
+2025-08-26T19:31:50.271099,heartbeat,System alive - heartbeat #44,2,True,0,0
+2025-08-26T19:32:20.275270,heartbeat,System alive - heartbeat #45,2,True,0,0
+2025-08-26T19:32:50.278167,heartbeat,System alive - heartbeat #46,2,True,0,0
+2025-08-26T19:33:20.281678,heartbeat,System alive - heartbeat #47,2,True,0,0
+2025-08-26T19:33:50.286656,heartbeat,System alive - heartbeat #48,2,True,0,0
+2025-08-26T19:34:20.291201,heartbeat,System alive - heartbeat #49,2,True,0,0
+2025-08-26T19:34:50.294898,heartbeat,System alive - heartbeat #50,2,True,0,0
+2025-08-26T19:35:20.296517,heartbeat,System alive - heartbeat #51,2,True,0,0
+2025-08-26T19:35:50.298814,heartbeat,System alive - heartbeat #52,2,True,0,0
+2025-08-26T19:36:20.301373,heartbeat,System alive - heartbeat #53,2,True,0,0
+2025-08-26T19:36:50.303886,heartbeat,System alive - heartbeat #54,2,True,0,0
+2025-08-26T19:37:20.306520,heartbeat,System alive - heartbeat #55,2,True,0,0
+2025-08-26T19:37:50.308727,heartbeat,System alive - heartbeat #56,2,True,0,0
+2025-08-26T19:38:20.310840,heartbeat,System alive - heartbeat #57,2,True,0,0
+2025-08-26T19:38:50.313019,heartbeat,System alive - heartbeat #58,2,True,0,0
+2025-08-26T19:39:20.315509,heartbeat,System alive - heartbeat #59,2,True,0,0
+2025-08-26T19:39:50.319933,heartbeat,System alive - heartbeat #60,2,True,0,0
+2025-08-26T19:40:20.324982,heartbeat,System alive - heartbeat #61,2,True,0,0
+2025-08-26T19:40:50.326911,heartbeat,System alive - heartbeat #62,2,True,0,0
+2025-08-26T19:41:20.329163,heartbeat,System alive - heartbeat #63,2,True,0,0
+2025-08-26T19:41:50.331403,heartbeat,System alive - heartbeat #64,2,True,0,0
+2025-08-26T19:42:20.334511,heartbeat,System alive - heartbeat #65,2,True,0,0
+2025-08-26T19:42:50.338198,heartbeat,System alive - heartbeat #66,2,True,0,0
+2025-08-26T19:43:20.341208,heartbeat,System alive - heartbeat #67,2,True,0,0
+2025-08-26T19:43:50.343613,heartbeat,System alive - heartbeat #68,2,True,0,0
+2025-08-26T19:44:20.346700,heartbeat,System alive - heartbeat #69,2,True,0,0
+2025-08-26T19:44:50.350000,heartbeat,System alive - heartbeat #70,2,True,0,0
+2025-08-26T19:45:20.353557,heartbeat,System alive - heartbeat #71,2,True,0,0
+2025-08-26T19:45:50.356486,heartbeat,System alive - heartbeat #72,2,True,0,0
+2025-08-26T19:46:20.358960,heartbeat,System alive - heartbeat #73,2,True,0,0
+2025-08-26T19:46:50.360910,heartbeat,System alive - heartbeat #74,2,True,0,0
+2025-08-26T19:47:20.363518,heartbeat,System alive - heartbeat #75,2,True,0,0
+2025-08-26T19:47:50.365878,heartbeat,System alive - heartbeat #76,2,True,0,0
+2025-08-26T19:48:20.368223,heartbeat,System alive - heartbeat #77,2,True,0,0
+2025-08-26T19:48:50.370748,heartbeat,System alive - heartbeat #78,2,True,0,0
+2025-08-26T19:49:20.373318,heartbeat,System alive - heartbeat #79,2,True,0,0
+2025-08-26T19:49:50.375399,heartbeat,System alive - heartbeat #80,2,True,0,0
+2025-08-26T19:50:20.378260,heartbeat,System alive - heartbeat #81,2,True,0,0
+2025-08-26T19:50:50.381588,heartbeat,System alive - heartbeat #82,2,True,0,0
+2025-08-26T19:51:20.384796,heartbeat,System alive - heartbeat #83,2,True,0,0
+2025-08-26T19:51:50.387733,heartbeat,System alive - heartbeat #84,2,True,0,0
+2025-08-26T19:52:20.391766,heartbeat,System alive - heartbeat #85,2,True,0,0
+2025-08-26T19:52:50.395973,heartbeat,System alive - heartbeat #86,2,True,0,0
+2025-08-26T19:53:20.399904,heartbeat,System alive - heartbeat #87,2,True,0,0
+2025-08-26T19:53:50.402339,heartbeat,System alive - heartbeat #88,2,True,0,0
+2025-08-26T19:54:20.405535,heartbeat,System alive - heartbeat #89,2,True,0,0
+2025-08-26T19:54:50.408578,heartbeat,System alive - heartbeat #90,2,True,0,0
+2025-08-26T19:55:20.411431,heartbeat,System alive - heartbeat #91,2,True,0,0
+2025-08-26T19:55:50.414120,heartbeat,System alive - heartbeat #92,2,True,0,0
+2025-08-26T19:56:20.416435,heartbeat,System alive - heartbeat #93,2,True,0,0
+2025-08-26T19:56:50.419797,heartbeat,System alive - heartbeat #94,2,True,0,0
+2025-08-26T19:57:20.422229,heartbeat,System alive - heartbeat #95,2,True,0,0
+2025-08-26T19:57:50.425161,heartbeat,System alive - heartbeat #96,2,True,0,0
+2025-08-26T19:58:20.428201,heartbeat,System alive - heartbeat #97,2,True,0,0
+2025-08-26T19:58:50.430082,heartbeat,System alive - heartbeat #98,2,True,0,0
+2025-08-26T19:59:20.432905,heartbeat,System alive - heartbeat #99,2,True,0,0
+2025-08-26T19:59:50.435751,heartbeat,System alive - heartbeat #100,2,True,0,0
+2025-08-26T20:00:20.438558,heartbeat,System alive - heartbeat #101,2,True,0,0
+2025-08-26T20:00:50.441035,heartbeat,System alive - heartbeat #102,2,True,0,0
+2025-08-26T20:01:20.443515,heartbeat,System alive - heartbeat #103,2,True,0,0
+2025-08-26T20:01:50.446625,heartbeat,System alive - heartbeat #104,2,True,0,0
+2025-08-26T20:02:20.449243,heartbeat,System alive - heartbeat #105,2,True,0,0
+2025-08-26T20:02:50.451890,heartbeat,System alive - heartbeat #106,2,True,0,0
+2025-08-26T20:03:20.454484,heartbeat,System alive - heartbeat #107,2,True,0,0
+2025-08-26T20:03:50.457107,heartbeat,System alive - heartbeat #108,2,True,0,0
+2025-08-26T20:04:20.459809,heartbeat,System alive - heartbeat #109,2,True,0,0
+2025-08-26T20:04:50.462741,heartbeat,System alive - heartbeat #110,2,True,0,0
+2025-08-26T20:05:20.466395,heartbeat,System alive - heartbeat #111,2,True,0,0
+2025-08-26T20:05:50.469091,heartbeat,System alive - heartbeat #112,2,True,0,0
+2025-08-26T20:06:20.471453,heartbeat,System alive - heartbeat #113,2,True,0,0
+2025-08-26T20:06:50.473760,heartbeat,System alive - heartbeat #114,2,True,0,0
+2025-08-26T20:07:20.476332,heartbeat,System alive - heartbeat #115,2,True,0,0
+2025-08-26T20:07:50.479337,heartbeat,System alive - heartbeat #116,2,True,0,0
+2025-08-26T20:08:20.482301,heartbeat,System alive - heartbeat #117,2,True,0,0
+2025-08-26T20:08:50.485143,heartbeat,System alive - heartbeat #118,2,True,0,0
+2025-08-26T20:09:20.487319,heartbeat,System alive - heartbeat #119,2,True,0,0
+2025-08-26T20:09:50.490224,heartbeat,System alive - heartbeat #120,2,True,0,0
+2025-08-26T20:10:20.492765,heartbeat,System alive - heartbeat #121,2,True,0,0
+2025-08-26T20:10:50.495181,heartbeat,System alive - heartbeat #122,2,True,0,0
+2025-08-26T20:11:20.497539,heartbeat,System alive - heartbeat #123,2,True,0,0
+2025-08-26T20:11:50.500154,heartbeat,System alive - heartbeat #124,2,True,0,0
+2025-08-26T20:12:20.503322,heartbeat,System alive - heartbeat #125,2,True,0,0
+2025-08-26T20:12:50.506641,heartbeat,System alive - heartbeat #126,2,True,0,0
+2025-08-26T20:13:20.510065,heartbeat,System alive - heartbeat #127,2,True,0,0
+2025-08-26T20:13:50.513461,heartbeat,System alive - heartbeat #128,2,True,0,0
+2025-08-26T20:14:20.516057,heartbeat,System alive - heartbeat #129,2,True,0,0
+2025-08-26T20:14:50.519159,heartbeat,System alive - heartbeat #130,2,True,0,0
+2025-08-26T20:15:20.521820,heartbeat,System alive - heartbeat #131,2,True,0,0
+2025-08-26T20:15:50.523498,heartbeat,System alive - heartbeat #132,2,True,0,0
+2025-08-26T20:16:20.525982,heartbeat,System alive - heartbeat #133,2,True,0,0
+2025-08-26T20:16:50.527852,heartbeat,System alive - heartbeat #134,2,True,0,0
+2025-08-26T20:17:20.530144,heartbeat,System alive - heartbeat #135,2,True,0,0
+2025-08-26T20:17:50.532346,heartbeat,System alive - heartbeat #136,2,True,0,0
+2025-08-26T20:18:20.534543,heartbeat,System alive - heartbeat #137,2,True,0,0
+2025-08-26T20:18:50.536388,heartbeat,System alive - heartbeat #138,2,True,0,0
+2025-08-26T20:19:20.538668,heartbeat,System alive - heartbeat #139,2,True,0,0
+2025-08-26T20:20:06.456227,heartbeat,System alive - heartbeat #1,2,True,0,10,1756219806.4562433,0,0,0,0,0,0,30
+2025-08-26T20:20:36.460288,heartbeat,System alive - heartbeat #2,2,True,0,11,1756219836.4603012,0,0,0,0,0,0,30
+2025-08-26T20:21:06.463340,heartbeat,System alive - heartbeat #3,2,True,0,11,1756219866.463365,0,0,0,0,0,0,30
+2025-08-26T20:21:36.466880,heartbeat,System alive - heartbeat #4,2,True,0,12,1756219896.466896,0,0,0,0,0,0,30
+2025-08-26T20:22:06.471661,heartbeat,System alive - heartbeat #5,2,True,0,13,1756219926.4716966,0,0,0,0,0,0,30
+2025-08-26T20:22:36.475524,heartbeat,System alive - heartbeat #6,2,True,0,13,1756219956.4755287,0,0,0,0,0,0,30
+2025-08-26T20:23:06.478594,heartbeat,System alive - heartbeat #7,2,True,0,13,1756219986.4786048,0,0,0,0,0,0,30
+2025-08-26T20:23:36.482884,heartbeat,System alive - heartbeat #8,2,True,0,14,1756220016.4828966,0,0,0,0,0,0,30
+2025-08-26T20:24:06.486405,heartbeat,System alive - heartbeat #9,2,True,0,14,1756220046.4864118,0,0,0,0,0,0,30
+2025-08-26T20:24:36.489354,heartbeat,System alive - heartbeat #10,2,True,0,15,1756220076.48936,0,0,0,0,0,0,30
+2025-08-26T20:25:06.492324,heartbeat,System alive - heartbeat #11,2,True,0,20,1756220106.4923322,0,0,0,0,0,0,30
+2025-08-26T20:25:36.495237,heartbeat,System alive - heartbeat #12,2,True,0,20,1756220136.4952471,0,0,0,0,0,0,30
+2025-08-26T20:26:06.498006,heartbeat,System alive - heartbeat #13,2,True,0,20,1756220166.498014,0,0,0,0,0,0,30
+2025-08-26T20:26:36.500644,heartbeat,System alive - heartbeat #14,2,True,0,21,1756220196.50065,0,0,0,0,0,0,30
+2025-08-26T20:27:06.502417,heartbeat,System alive - heartbeat #15,2,True,0,22,1756220226.5024245,0,0,0,0,0,0,30
+2025-08-26T20:27:36.504847,heartbeat,System alive - heartbeat #16,2,True,0,24,1756220256.5048544,0,0,0,0,0,0,30
+2025-08-26T20:28:06.507524,heartbeat,System alive - heartbeat #17,2,True,0,24,1756220286.5075307,0,0,0,0,0,0,30
+2025-08-26T20:28:36.509614,heartbeat,System alive - heartbeat #18,2,True,0,24,1756220316.509626,0,0,0,0,0,0,30
+2025-08-26T20:29:06.512212,heartbeat,System alive - heartbeat #19,2,True,0,24,1756220346.5122187,0,0,0,0,0,0,30
+2025-08-26T20:29:36.515124,heartbeat,System alive - heartbeat #20,2,True,0,24,1756220376.5151367,0,0,0,0,0,0,30
+2025-08-26T20:30:06.518156,heartbeat,System alive - heartbeat #21,2,True,0,27,1756220406.5181623,0,0,0,0,0,0,30
+2025-08-26T20:30:36.520556,heartbeat,System alive - heartbeat #22,2,True,0,29,1756220436.5205672,0,0,0,0,0,0,30
+2025-08-26T20:31:08.766265,heartbeat,System alive - heartbeat #1,2,True,0,0
+2025-08-26T20:31:38.769688,heartbeat,System alive - heartbeat #2,2,True,0,0
+2025-08-26T20:32:08.773053,heartbeat,System alive - heartbeat #3,2,True,0,0
+2025-08-26T20:32:38.776275,heartbeat,System alive - heartbeat #4,2,True,0,0
+2025-08-26T20:33:08.779146,heartbeat,System alive - heartbeat #5,2,True,0,0
+2025-08-26T20:33:38.834774,heartbeat,System alive - heartbeat #6,2,True,0,0
+2025-08-26T20:34:08.836833,heartbeat,System alive - heartbeat #7,2,True,0,0
+2025-08-26T20:34:38.839457,heartbeat,System alive - heartbeat #8,2,True,0,0
+2025-08-26T20:35:08.841835,heartbeat,System alive - heartbeat #9,2,True,0,0
+2025-08-26T20:35:38.844184,heartbeat,System alive - heartbeat #10,2,True,0,0
+2025-08-26T20:36:08.846757,heartbeat,System alive - heartbeat #11,2,True,0,0
+2025-08-26T20:36:38.851365,heartbeat,System alive - heartbeat #12,2,True,0,0
+2025-08-26T20:37:08.855045,heartbeat,System alive - heartbeat #13,2,True,0,0
+2025-08-26T20:37:38.857435,heartbeat,System alive - heartbeat #14,2,True,0,0
+2025-08-26T20:38:08.859547,heartbeat,System alive - heartbeat #15,2,True,0,0
+2025-08-26T20:38:38.862609,heartbeat,System alive - heartbeat #16,2,True,0,0
+2025-08-26T20:39:08.866181,heartbeat,System alive - heartbeat #17,2,True,0,0
+2025-08-26T20:39:38.870148,heartbeat,System alive - heartbeat #18,2,True,0,0
+2025-08-26T20:40:08.873103,heartbeat,System alive - heartbeat #19,2,True,0,0
+2025-08-26T20:40:38.875754,heartbeat,System alive - heartbeat #20,2,True,0,0
+2025-08-26T20:41:08.878539,heartbeat,System alive - heartbeat #21,2,True,0,0
+2025-08-26T20:42:09.924899,heartbeat,System alive - heartbeat #1,2,True,1,15,1756221129.9249074,70.9%,8.5%,68.5 Mbps
+2025-08-26T20:42:39.927145,heartbeat,System alive - heartbeat #2,2,True,1,16,1756221159.9271533,20.3%,5.2%,16.2 Mbps
+2025-08-26T20:43:09.930443,heartbeat,System alive - heartbeat #3,2,True,1,16,1756221189.930455,67.2%,35.4%,70.6 Mbps
+2025-08-26T20:43:39.933210,heartbeat,System alive - heartbeat #4,2,True,1,17,1756221219.9332159,38.5%,35.6%,10.8 Mbps
+2025-08-26T20:44:09.935248,heartbeat,System alive - heartbeat #5,2,True,1,20,1756221249.9352586,28.2%,27.5%,52.7 Mbps
+2025-08-26T20:44:39.937942,heartbeat,System alive - heartbeat #6,2,True,1,21,1756221279.9379458,73.9%,38.4%,51.1 Mbps
+2025-08-26T20:45:09.941435,heartbeat,System alive - heartbeat #7,2,True,1,22,1756221309.9414492,74.6%,38.5%,22.6 Mbps
+2025-08-26T20:45:39.945604,heartbeat,System alive - heartbeat #8,2,True,1,24,1756221339.9456108,28.9%,14.5%,11.7 Mbps
+2025-08-26T20:46:09.948789,heartbeat,System alive - heartbeat #9,2,True,1,24,1756221369.9488032,45.2%,15.2%,13.9 Mbps
+2025-08-26T20:46:39.952293,heartbeat,System alive - heartbeat #10,2,True,1,24,1756221399.952305,57.3%,19.5%,23.1 Mbps
+2025-08-26T20:47:09.955844,heartbeat,System alive - heartbeat #11,2,True,1,24,1756221429.9558527,33.8%,16.7%,22.6 Mbps
+2025-08-26T20:47:39.961680,heartbeat,System alive - heartbeat #12,2,True,1,24,1756221459.9616876,53.3%,30.4%,20.3 Mbps
+2025-08-26T20:48:09.965165,heartbeat,System alive - heartbeat #13,2,True,1,24,1756221489.9651732,42.6%,14.2%,31.6 Mbps
+2025-08-26T20:48:39.968294,heartbeat,System alive - heartbeat #14,2,True,1,24,1756221519.9682996,34.3%,15.5%,42.0 Mbps
+2025-08-26T20:49:09.971476,heartbeat,System alive - heartbeat #15,2,True,1,24,1756221549.9714923,65.0%,11.9%,71.2 Mbps
+2025-08-26T20:49:39.974219,heartbeat,System alive - heartbeat #16,2,True,1,24,1756221579.974227,40.5%,29.1%,31.0 Mbps
+2025-08-26T20:50:09.976704,heartbeat,System alive - heartbeat #17,2,True,1,24,1756221609.976709,52.5%,35.7%,69.0 Mbps
+2025-08-26T20:50:39.978808,heartbeat,System alive - heartbeat #18,2,True,1,25,1756221639.9788136,68.7%,18.8%,58.5 Mbps
+2025-08-26T20:51:09.981212,heartbeat,System alive - heartbeat #19,2,True,1,26,1756221669.9812162,62.1%,11.6%,34.1 Mbps
+2025-08-26T20:51:39.984195,heartbeat,System alive - heartbeat #20,2,True,1,26,1756221699.9842024,62.1%,33.7%,19.5 Mbps
+2025-08-26T20:52:09.986114,heartbeat,System alive - heartbeat #21,2,True,1,28,1756221729.9861186,35.8%,7.5%,30.6 Mbps
+2025-08-26T20:52:39.988343,heartbeat,System alive - heartbeat #22,2,True,1,28,1756221759.9883475,41.0%,28.3%,87.1 Mbps
+2025-08-26T20:53:09.990597,heartbeat,System alive - heartbeat #23,2,True,1,28,1756221789.9906034,67.6%,25.1%,37.3 Mbps
+2025-08-26T20:53:39.993207,heartbeat,System alive - heartbeat #24,2,True,1,28,1756221819.9932108,58.4%,15.6%,26.9 Mbps
+2025-08-26T20:54:09.995801,heartbeat,System alive - heartbeat #25,2,True,1,28,1756221849.9958155,22.6%,26.8%,2.0 Mbps
+2025-08-26T20:54:39.998880,heartbeat,System alive - heartbeat #26,2,True,1,28,1756221879.9988859,31.4%,10.3%,10.3 Mbps
+2025-08-26T20:55:10.002220,heartbeat,System alive - heartbeat #27,2,True,1,28,1756221910.0022347,75.1%,6.6%,78.6 Mbps
+2025-08-26T20:55:40.005455,heartbeat,System alive - heartbeat #28,2,True,1,28,1756221940.0054636,63.8%,21.8%,20.1 Mbps
+2025-08-26T20:56:10.008484,heartbeat,System alive - heartbeat #29,2,True,1,28,1756221970.0084906,69.9%,33.4%,1.5 Mbps
+2025-08-26T20:56:40.011210,heartbeat,System alive - heartbeat #30,2,True,1,30,1756222000.0112221,76.7%,39.0%,18.0 Mbps
+2025-08-26T20:57:10.014217,heartbeat,System alive - heartbeat #31,2,True,1,30,1756222030.014224,62.7%,23.4%,16.9 Mbps
+2025-08-26T20:57:40.016781,heartbeat,System alive - heartbeat #32,2,True,1,30,1756222060.0167882,77.8%,34.6%,35.5 Mbps
+2025-08-26T20:58:10.019554,heartbeat,System alive - heartbeat #33,2,True,1,30,1756222090.0195665,42.3%,7.4%,18.9 Mbps
+2025-08-26T20:58:40.022441,heartbeat,System alive - heartbeat #34,2,True,1,31,1756222120.0224462,49.2%,16.3%,53.2 Mbps
+2025-08-26T20:59:10.025317,heartbeat,System alive - heartbeat #35,2,True,1,32,1756222150.025333,24.6%,18.0%,68.6 Mbps
+2025-08-26T20:59:40.027846,heartbeat,System alive - heartbeat #36,2,True,1,32,1756222180.027851,61.1%,10.2%,57.4 Mbps
+2025-08-26T21:00:10.030180,heartbeat,System alive - heartbeat #37,2,True,1,35,1756222210.0301926,35.3%,24.1%,57.4 Mbps
+2025-08-26T21:00:40.032773,heartbeat,System alive - heartbeat #38,2,True,1,38,1756222240.032777,28.2%,20.6%,27.7 Mbps
+2025-08-26T21:01:10.035006,heartbeat,System alive - heartbeat #39,2,True,1,38,1756222270.0350122,28.0%,24.7%,60.8 Mbps
+2025-08-26T21:01:40.036643,heartbeat,System alive - heartbeat #40,2,True,1,39,1756222300.036647,46.0%,9.1%,13.2 Mbps
+2025-08-26T21:02:10.039090,heartbeat,System alive - heartbeat #41,2,True,1,39,1756222330.0391035,75.9%,38.7%,52.3 Mbps
+2025-08-26T21:02:40.043635,heartbeat,System alive - heartbeat #42,2,True,1,39,1756222360.0436437,63.6%,6.1%,30.4 Mbps
+2025-08-26T21:03:10.047374,heartbeat,System alive - heartbeat #43,2,True,1,39,1756222390.0473802,73.8%,26.3%,28.0 Mbps
+2025-08-26T21:03:40.049973,heartbeat,System alive - heartbeat #44,2,True,1,39,1756222420.0499845,73.6%,12.3%,92.1 Mbps
+2025-08-26T21:04:10.053530,heartbeat,System alive - heartbeat #45,2,True,1,39,1756222450.05354,70.4%,14.6%,77.9 Mbps
+2025-08-26T21:04:40.055914,heartbeat,System alive - heartbeat #46,2,True,1,39,1756222480.0559201,47.3%,39.0%,99.6 Mbps
+2025-08-26T21:05:10.058326,heartbeat,System alive - heartbeat #47,2,True,1,39,1756222510.0583322,30.3%,10.5%,29.7 Mbps
+2025-08-26T21:05:40.060643,heartbeat,System alive - heartbeat #48,2,True,1,40,1756222540.0606518,79.8%,26.7%,57.8 Mbps
+2025-08-26T21:06:10.070661,heartbeat,System alive - heartbeat #49,2,True,1,41,1756222570.0706754,67.6%,15.1%,22.4 Mbps
+2025-08-26T21:06:40.073701,heartbeat,System alive - heartbeat #50,2,True,1,41,1756222600.0737095,36.1%,30.6%,47.6 Mbps
+2025-08-26T21:07:10.076030,heartbeat,System alive - heartbeat #51,2,True,1,41,1756222630.0760357,42.4%,19.8%,79.3 Mbps
+2025-08-26T21:07:40.078604,heartbeat,System alive - heartbeat #52,2,True,1,41,1756222660.0786111,52.3%,34.9%,56.0 Mbps
+2025-08-26T21:08:10.081463,heartbeat,System alive - heartbeat #53,2,True,1,41,1756222690.0814803,36.6%,10.0%,75.2 Mbps
+2025-08-26T21:08:40.084815,heartbeat,System alive - heartbeat #54,2,True,1,41,1756222720.0848274,54.5%,17.5%,16.4 Mbps
+2025-08-26T21:09:10.088541,heartbeat,System alive - heartbeat #55,2,True,1,41,1756222750.0885563,50.1%,33.3%,48.8 Mbps
+2025-08-26T21:09:40.091879,heartbeat,System alive - heartbeat #56,2,True,1,41,1756222780.091896,37.7%,23.3%,71.8 Mbps
+2025-08-26T21:10:10.094780,heartbeat,System alive - heartbeat #57,2,True,1,41,1756222810.0947845,38.0%,27.6%,71.9 Mbps
+2025-08-26T21:10:40.096716,heartbeat,System alive - heartbeat #58,2,True,1,41,1756222840.0967226,55.2%,26.9%,98.9 Mbps
+2025-08-26T21:11:10.100043,heartbeat,System alive - heartbeat #59,2,True,1,41,1756222870.1000528,20.9%,36.5%,3.8 Mbps
+2025-08-26T21:11:40.103422,heartbeat,System alive - heartbeat #60,2,True,1,41,1756222900.1034312,33.4%,22.8%,62.3 Mbps
+2025-08-26T21:12:10.106305,heartbeat,System alive - heartbeat #61,2,True,1,43,1756222930.1063168,57.3%,35.8%,40.7 Mbps
+2025-08-26T21:12:40.109540,heartbeat,System alive - heartbeat #62,2,True,1,44,1756222960.1095512,24.1%,6.6%,19.9 Mbps
+2025-08-26T21:13:10.112662,heartbeat,System alive - heartbeat #63,2,True,1,44,1756222990.1126754,52.6%,10.6%,4.2 Mbps
+2025-08-26T21:13:40.115459,heartbeat,System alive - heartbeat #64,2,True,1,44,1756223020.1154652,77.1%,36.0%,12.6 Mbps
+2025-08-26T21:14:10.118011,heartbeat,System alive - heartbeat #65,2,True,1,45,1756223050.118019,54.9%,33.8%,96.8 Mbps
+2025-08-26T21:14:40.120125,heartbeat,System alive - heartbeat #66,2,True,1,46,1756223080.1201472,58.6%,30.2%,63.2 Mbps
+2025-08-26T21:15:10.123432,heartbeat,System alive - heartbeat #67,2,True,1,46,1756223110.123447,52.3%,38.2%,69.1 Mbps
+2025-08-26T21:15:40.126895,heartbeat,System alive - heartbeat #68,2,True,1,47,1756223140.126904,55.6%,28.8%,33.3 Mbps
+2025-08-26T21:16:10.129711,heartbeat,System alive - heartbeat #69,2,True,1,48,1756223170.1297162,30.5%,10.4%,36.4 Mbps
+2025-08-26T21:16:40.132638,heartbeat,System alive - heartbeat #70,2,True,1,49,1756223200.1326478,45.6%,29.2%,33.4 Mbps
+2025-08-26T21:17:10.135149,heartbeat,System alive - heartbeat #71,2,True,1,50,1756223230.1351533,52.2%,13.1%,77.9 Mbps
+2025-08-26T21:17:40.137434,heartbeat,System alive - heartbeat #72,2,True,1,50,1756223260.1374435,37.1%,24.1%,44.4 Mbps
+2025-08-26T21:18:10.140252,heartbeat,System alive - heartbeat #73,2,True,1,50,1756223290.1402595,76.0%,36.1%,6.4 Mbps
+2025-08-26T21:18:40.142613,heartbeat,System alive - heartbeat #74,2,True,1,50,1756223320.1426184,24.0%,5.1%,57.0 Mbps
+2025-08-26T21:19:10.144646,heartbeat,System alive - heartbeat #75,2,True,1,50,1756223350.144658,30.2%,20.4%,85.9 Mbps
+2025-08-26T21:19:40.147741,heartbeat,System alive - heartbeat #76,2,True,1,50,1756223380.1477501,44.6%,11.2%,9.0 Mbps
+2025-08-26T21:20:10.150737,heartbeat,System alive - heartbeat #77,2,True,1,50,1756223410.1507497,64.1%,28.0%,56.0 Mbps
+2025-08-26T21:20:40.153477,heartbeat,System alive - heartbeat #78,2,True,1,50,1756223440.153482,36.0%,17.4%,32.2 Mbps
+2025-08-26T21:21:10.156542,heartbeat,System alive - heartbeat #79,2,True,1,50,1756223470.1565506,21.3%,38.2%,70.2 Mbps
+2025-08-26T21:21:40.159894,heartbeat,System alive - heartbeat #80,2,True,1,50,1756223500.159905,72.0%,27.7%,61.8 Mbps
+2025-08-26T21:22:10.162503,heartbeat,System alive - heartbeat #81,2,True,1,50,1756223530.1625087,48.8%,39.3%,88.1 Mbps
+2025-08-26T21:22:40.164626,heartbeat,System alive - heartbeat #82,2,True,1,50,1756223560.164633,58.3%,19.5%,84.3 Mbps
+2025-08-26T21:23:10.167301,heartbeat,System alive - heartbeat #83,2,True,1,50,1756223590.1673093,79.6%,33.3%,69.7 Mbps
+2025-08-26T21:23:40.169607,heartbeat,System alive - heartbeat #84,2,True,1,51,1756223620.1696165,66.2%,21.0%,29.3 Mbps
+2025-08-26T21:24:10.172200,heartbeat,System alive - heartbeat #85,2,True,1,51,1756223650.1722043,23.8%,6.6%,3.0 Mbps
+2025-08-26T21:24:40.174191,heartbeat,System alive - heartbeat #86,2,True,1,51,1756223680.1741977,54.2%,35.5%,85.7 Mbps
+2025-08-26T21:25:10.177000,heartbeat,System alive - heartbeat #87,2,True,1,51,1756223710.1770082,69.9%,35.1%,33.1 Mbps
+2025-08-26T21:25:40.179754,heartbeat,System alive - heartbeat #88,2,True,1,51,1756223740.1797616,22.2%,23.6%,34.4 Mbps
+2025-08-26T21:26:12.658789,heartbeat,System alive - heartbeat #89,2,True,1,52,1756223772.6587932,32.8%,11.5%,62.9 Mbps
+2025-08-26T21:26:42.660779,heartbeat,System alive - heartbeat #90,2,True,1,52,1756223802.6607869,30.9%,27.2%,34.5 Mbps
+2025-08-26T21:27:12.663753,heartbeat,System alive - heartbeat #91,2,True,1,53,1756223832.6637638,70.0%,31.2%,76.9 Mbps
+2025-08-26T21:27:42.667133,heartbeat,System alive - heartbeat #92,2,True,1,53,1756223862.6671429,72.2%,30.9%,92.8 Mbps
+2025-08-26T21:28:12.669920,heartbeat,System alive - heartbeat #93,2,True,1,53,1756223892.6699274,46.1%,33.7%,21.5 Mbps
+2025-08-26T21:28:42.672024,heartbeat,System alive - heartbeat #94,2,True,1,53,1756223922.6720302,28.4%,10.6%,5.6 Mbps
+2025-08-26T21:29:12.675390,heartbeat,System alive - heartbeat #95,2,True,1,53,1756223952.6754017,20.9%,22.7%,57.7 Mbps
+2025-08-26T21:29:42.678514,heartbeat,System alive - heartbeat #96,2,True,1,53,1756223982.678523,67.2%,7.0%,20.5 Mbps
+2025-08-26T21:30:12.681544,heartbeat,System alive - heartbeat #97,2,True,1,54,1756224012.681559,33.1%,33.8%,51.9 Mbps
+2025-08-26T21:30:42.684731,heartbeat,System alive - heartbeat #98,2,True,1,56,1756224042.684744,64.0%,19.7%,46.5 Mbps
+2025-08-26T21:31:12.687380,heartbeat,System alive - heartbeat #99,2,True,1,57,1756224072.6873848,60.8%,15.6%,50.5 Mbps
+2025-08-26T21:31:42.689114,heartbeat,System alive - heartbeat #100,2,True,1,58,1756224102.6891205,29.8%,32.5%,78.5 Mbps
+2025-08-26T21:32:12.691493,heartbeat,System alive - heartbeat #101,2,True,1,58,1756224132.691507,55.5%,33.8%,11.9 Mbps
+2025-08-26T21:32:42.695604,heartbeat,System alive - heartbeat #102,2,True,1,60,1756224162.695616,35.0%,7.5%,11.3 Mbps
+2025-08-26T21:33:12.699083,heartbeat,System alive - heartbeat #103,2,True,1,61,1756224192.6990926,63.8%,27.8%,28.3 Mbps
+2025-08-26T21:33:42.703118,heartbeat,System alive - heartbeat #104,2,True,1,61,1756224222.703132,24.8%,13.5%,50.4 Mbps
+2025-08-26T21:34:12.705174,heartbeat,System alive - heartbeat #105,2,True,1,61,1756224252.705181,77.1%,13.7%,95.1 Mbps
+2025-08-26T21:34:42.707709,heartbeat,System alive - heartbeat #106,2,True,1,61,1756224282.7077146,44.5%,39.3%,10.9 Mbps
+2025-08-26T21:35:12.710942,heartbeat,System alive - heartbeat #107,2,True,1,61,1756224312.710948,20.6%,19.0%,42.0 Mbps
+2025-08-26T21:35:42.713023,heartbeat,System alive - heartbeat #108,2,True,1,61,1756224342.7130318,76.7%,5.5%,31.9 Mbps
+2025-08-26T21:36:12.715406,heartbeat,System alive - heartbeat #109,2,True,1,61,1756224372.7154102,77.0%,37.4%,3.1 Mbps
+2025-08-26T21:36:42.717389,heartbeat,System alive - heartbeat #110,2,True,1,62,1756224402.7173996,21.3%,6.8%,3.1 Mbps
+2025-08-26T21:37:12.720430,heartbeat,System alive - heartbeat #111,2,True,1,62,1756224432.7204351,43.5%,39.5%,32.0 Mbps
+2025-08-26T21:37:42.722465,heartbeat,System alive - heartbeat #112,2,True,1,62,1756224462.7224689,66.2%,27.0%,5.7 Mbps
+2025-08-26T21:38:12.724866,heartbeat,System alive - heartbeat #113,2,True,1,62,1756224492.7248769,43.2%,11.4%,25.3 Mbps
+2025-08-26T21:38:42.727770,heartbeat,System alive - heartbeat #114,2,True,1,63,1756224522.7277768,30.0%,36.7%,53.7 Mbps
+2025-08-26T21:39:12.730598,heartbeat,System alive - heartbeat #115,2,True,1,63,1756224552.7306058,64.0%,5.3%,26.0 Mbps
+2025-08-26T21:39:42.734060,heartbeat,System alive - heartbeat #116,2,True,1,64,1756224582.7340686,43.1%,20.2%,83.1 Mbps
+2025-08-26T21:40:12.737277,heartbeat,System alive - heartbeat #117,2,True,1,64,1756224612.7372813,45.6%,28.0%,91.5 Mbps
+2025-08-26T21:40:42.739745,heartbeat,System alive - heartbeat #118,2,True,1,64,1756224642.7397497,23.8%,8.9%,85.0 Mbps
+2025-08-26T21:41:12.741919,heartbeat,System alive - heartbeat #119,2,True,1,64,1756224672.741925,70.3%,14.6%,72.2 Mbps
+2025-08-26T21:41:42.744101,heartbeat,System alive - heartbeat #120,2,True,1,64,1756224702.7441056,52.5%,31.7%,62.3 Mbps
+2025-08-26T21:42:12.746217,heartbeat,System alive - heartbeat #121,2,True,1,64,1756224732.7462213,44.6%,38.0%,46.7 Mbps
+2025-08-26T21:42:42.748239,heartbeat,System alive - heartbeat #122,2,True,1,64,1756224762.7482476,30.5%,6.6%,39.6 Mbps
+2025-08-26T21:43:45.764639,heartbeat,System alive - heartbeat #1,2,True,1,7,1756224825.7646441,31.9%,7.4%,11.6 Mbps
+2025-08-26T21:44:15.766276,heartbeat,System alive - heartbeat #2,2,True,1,8,1756224855.76628,29.1%,20.2%,15.7 Mbps
+2025-08-26T21:44:45.768331,heartbeat,System alive - heartbeat #3,2,True,1,9,1756224885.768338,69.6%,10.4%,16.4 Mbps
+2025-08-26T21:45:15.770739,heartbeat,System alive - heartbeat #4,2,True,1,11,1756224915.7707462,59.5%,30.0%,99.8 Mbps
+2025-08-26T21:45:45.772529,heartbeat,System alive - heartbeat #5,2,True,1,11,1756224945.772537,31.7%,14.2%,53.9 Mbps
+2025-08-26T21:46:15.774717,heartbeat,System alive - heartbeat #6,2,True,1,12,1756224975.7747376,48.9%,9.4%,24.4 Mbps
+2025-08-26T21:46:45.776525,heartbeat,System alive - heartbeat #7,2,True,1,14,1756225005.776531,46.5%,33.7%,28.3 Mbps
+2025-08-26T21:47:15.778300,heartbeat,System alive - heartbeat #8,2,True,1,15,1756225035.7783084,76.7%,35.9%,91.8 Mbps
+2025-08-26T21:47:45.780558,heartbeat,System alive - heartbeat #9,2,True,1,15,1756225065.7805626,24.4%,8.7%,4.5 Mbps
+2025-08-26T21:48:15.782444,heartbeat,System alive - heartbeat #10,2,True,1,15,1756225095.782448,70.7%,38.3%,35.7 Mbps
+2025-08-26T21:48:45.784259,heartbeat,System alive - heartbeat #11,2,True,1,15,1756225125.784267,36.7%,37.7%,91.2 Mbps
+2025-08-26T21:49:15.786382,heartbeat,System alive - heartbeat #12,2,True,1,15,1756225155.7863872,53.9%,36.1%,69.2 Mbps
+2025-08-26T21:49:45.788497,heartbeat,System alive - heartbeat #13,2,True,1,15,1756225185.788501,33.6%,12.0%,64.4 Mbps
+2025-08-26T21:50:15.790220,heartbeat,System alive - heartbeat #14,2,True,1,15,1756225215.790226,49.4%,6.9%,1.6 Mbps
+2025-08-26T21:50:45.792250,heartbeat,System alive - heartbeat #15,2,True,1,15,1756225245.792254,34.1%,12.5%,8.5 Mbps
+2025-08-26T21:51:15.794352,heartbeat,System alive - heartbeat #16,2,True,1,15,1756225275.7943578,48.9%,14.9%,53.9 Mbps
+2025-08-26T21:51:45.796357,heartbeat,System alive - heartbeat #17,2,True,1,15,1756225305.7963624,28.2%,39.3%,47.4 Mbps
+2025-08-26T21:52:15.798890,heartbeat,System alive - heartbeat #18,2,True,1,15,1756225335.7988968,79.1%,6.0%,96.6 Mbps
+2025-08-26T21:52:45.801216,heartbeat,System alive - heartbeat #19,2,True,1,15,1756225365.8012238,39.8%,8.7%,65.5 Mbps
+2025-08-26T21:53:15.803566,heartbeat,System alive - heartbeat #20,2,True,1,15,1756225395.8035777,78.1%,29.2%,75.8 Mbps
+2025-08-26T21:53:45.806671,heartbeat,System alive - heartbeat #21,2,True,1,16,1756225425.8066788,58.4%,15.1%,45.2 Mbps
+2025-08-26T21:54:15.810030,heartbeat,System alive - heartbeat #22,2,True,1,16,1756225455.8100414,28.7%,11.0%,76.9 Mbps
+2025-08-26T21:54:45.813195,heartbeat,System alive - heartbeat #23,2,True,1,16,1756225485.8132052,26.0%,28.8%,80.0 Mbps
+2025-08-26T21:55:15.816798,heartbeat,System alive - heartbeat #24,2,True,1,17,1756225515.8168116,51.9%,29.9%,54.4 Mbps
+2025-08-26T21:55:45.819896,heartbeat,System alive - heartbeat #25,2,True,1,17,1756225545.8199017,45.5%,27.7%,22.4 Mbps
+2025-08-26T21:56:15.825995,heartbeat,System alive - heartbeat #26,2,True,1,22,1756225575.8260007,25.0%,21.1%,95.8 Mbps
+2025-08-26T21:56:45.841879,heartbeat,System alive - heartbeat #27,2,True,1,22,1756225605.8418908,51.0%,12.2%,19.0 Mbps
+2025-08-26T21:57:15.846248,heartbeat,System alive - heartbeat #28,2,True,1,22,1756225635.8462603,48.5%,34.6%,17.5 Mbps
+2025-08-26T21:57:45.850224,heartbeat,System alive - heartbeat #29,2,True,1,23,1756225665.8502316,50.4%,38.6%,80.9 Mbps
+2025-08-26T21:58:15.852730,heartbeat,System alive - heartbeat #30,2,True,1,23,1756225695.8527389,33.9%,25.9%,23.6 Mbps
+2025-08-26T21:58:45.855445,heartbeat,System alive - heartbeat #31,2,True,1,23,1756225725.8554518,42.9%,29.6%,72.8 Mbps
+2025-08-26T21:59:15.857686,heartbeat,System alive - heartbeat #32,2,True,1,23,1756225755.857707,56.5%,13.1%,52.7 Mbps
+2025-08-26T21:59:45.860365,heartbeat,System alive - heartbeat #33,2,True,1,23,1756225785.8603737,56.1%,28.9%,16.1 Mbps
+2025-08-26T22:00:15.863503,heartbeat,System alive - heartbeat #34,2,True,1,25,1756225815.863515,66.9%,23.7%,21.9 Mbps
+2025-08-26T22:00:45.865947,heartbeat,System alive - heartbeat #35,2,True,1,26,1756225845.8659527,66.0%,7.6%,37.8 Mbps
+2025-08-26T22:01:15.868649,heartbeat,System alive - heartbeat #36,2,True,1,26,1756225875.868654,79.3%,32.4%,80.8 Mbps
+2025-08-26T22:01:45.871029,heartbeat,System alive - heartbeat #37,2,True,1,26,1756225905.8710437,62.4%,8.6%,62.0 Mbps
+2025-08-26T22:02:15.874824,heartbeat,System alive - heartbeat #38,2,True,1,27,1756225935.874838,53.2%,28.2%,52.0 Mbps
+2025-08-26T22:02:45.879047,heartbeat,System alive - heartbeat #39,2,True,1,27,1756225965.8790638,48.4%,30.7%,93.7 Mbps
+2025-08-26T22:03:15.882899,heartbeat,System alive - heartbeat #40,2,True,1,28,1756225995.8829124,22.6%,20.4%,29.5 Mbps
+2025-08-26T22:03:45.885635,heartbeat,System alive - heartbeat #41,2,True,1,29,1756226025.8856409,62.4%,5.0%,81.8 Mbps
+2025-08-26T22:04:15.888082,heartbeat,System alive - heartbeat #42,2,True,1,29,1756226055.8880908,22.5%,13.1%,54.8 Mbps
+2025-08-26T22:04:45.891753,heartbeat,System alive - heartbeat #43,2,True,1,29,1756226085.891767,71.0%,38.8%,7.5 Mbps
+2025-08-26T22:05:15.895492,heartbeat,System alive - heartbeat #44,2,True,1,32,1756226115.8954995,75.9%,16.7%,2.8 Mbps
+2025-08-26T22:05:45.898745,heartbeat,System alive - heartbeat #45,2,True,1,32,1756226145.8987584,25.0%,33.9%,81.1 Mbps
+2025-08-26T22:06:15.901676,heartbeat,System alive - heartbeat #46,2,True,1,32,1756226175.9016814,76.9%,25.2%,46.1 Mbps
+2025-08-26T22:06:45.904825,heartbeat,System alive - heartbeat #47,2,True,1,33,1756226205.9048295,42.0%,31.9%,42.6 Mbps
+2025-08-26T22:07:15.907014,heartbeat,System alive - heartbeat #48,2,True,1,33,1756226235.9070232,79.0%,38.2%,81.8 Mbps
+2025-08-26T22:07:45.909404,heartbeat,System alive - heartbeat #49,2,True,1,33,1756226265.909409,68.8%,11.6%,68.4 Mbps
+2025-08-26T22:08:15.911460,heartbeat,System alive - heartbeat #50,2,True,1,33,1756226295.9114735,22.0%,14.2%,91.3 Mbps
+2025-08-26T22:08:45.913909,heartbeat,System alive - heartbeat #51,2,True,1,33,1756226325.9139183,34.6%,17.7%,87.4 Mbps
+2025-08-26T22:09:15.917016,heartbeat,System alive - heartbeat #52,2,True,1,34,1756226355.9170213,70.9%,9.9%,27.4 Mbps
+2025-08-26T22:09:45.919457,heartbeat,System alive - heartbeat #53,2,True,1,34,1756226385.9194646,23.9%,16.9%,93.7 Mbps
+2025-08-26T22:10:15.921492,heartbeat,System alive - heartbeat #54,2,True,1,36,1756226415.9214985,31.7%,33.2%,59.6 Mbps
+2025-08-26T22:10:45.924100,heartbeat,System alive - heartbeat #55,2,True,1,37,1756226445.9241083,30.1%,36.0%,47.7 Mbps
+2025-08-26T22:11:15.926378,heartbeat,System alive - heartbeat #56,2,True,1,37,1756226475.9263852,20.6%,22.8%,94.7 Mbps
+2025-08-26T22:11:45.928698,heartbeat,System alive - heartbeat #57,2,True,1,37,1756226505.9287043,47.3%,16.1%,93.8 Mbps
+2025-08-26T22:12:15.931719,heartbeat,System alive - heartbeat #58,2,True,1,38,1756226535.9317245,38.0%,34.2%,46.6 Mbps
+2025-08-26T22:12:45.933828,heartbeat,System alive - heartbeat #59,2,True,1,38,1756226565.9338348,65.9%,30.9%,38.2 Mbps
+2025-08-26T22:13:15.936335,heartbeat,System alive - heartbeat #60,2,True,1,39,1756226595.9363387,34.1%,31.3%,48.6 Mbps
+2025-08-26T22:13:45.938273,heartbeat,System alive - heartbeat #61,2,True,1,40,1756226625.938279,74.7%,39.9%,3.6 Mbps
+2025-08-26T22:14:15.940888,heartbeat,System alive - heartbeat #62,2,True,1,40,1756226655.9408925,44.5%,24.4%,90.5 Mbps
+2025-08-26T22:14:45.943578,heartbeat,System alive - heartbeat #63,2,True,1,40,1756226685.9435833,39.1%,39.1%,25.3 Mbps
+2025-08-26T22:15:15.945690,heartbeat,System alive - heartbeat #64,2,True,1,41,1756226715.9456964,53.3%,25.8%,28.4 Mbps
+2025-08-26T22:15:45.948090,heartbeat,System alive - heartbeat #65,2,True,1,44,1756226745.9480994,37.1%,24.9%,95.6 Mbps
+2025-08-26T22:16:15.950706,heartbeat,System alive - heartbeat #66,2,True,1,44,1756226775.9507108,44.7%,27.1%,72.3 Mbps
+2025-08-26T22:16:45.952503,heartbeat,System alive - heartbeat #67,2,True,1,44,1756226805.952509,73.1%,21.1%,65.7 Mbps
+2025-08-26T22:17:15.955073,heartbeat,System alive - heartbeat #68,2,True,1,45,1756226835.9550784,38.1%,29.8%,82.6 Mbps
+2025-08-26T22:17:45.957244,heartbeat,System alive - heartbeat #69,2,True,1,47,1756226865.957251,44.4%,34.7%,64.8 Mbps
+2025-08-26T22:18:15.959529,heartbeat,System alive - heartbeat #70,2,True,1,47,1756226895.9595368,69.4%,5.6%,52.5 Mbps
+2025-08-26T22:18:45.962363,heartbeat,System alive - heartbeat #71,2,True,1,49,1756226925.9623692,33.7%,22.2%,66.0 Mbps
+2025-08-26T22:19:15.964417,heartbeat,System alive - heartbeat #72,2,True,1,50,1756226955.9644258,56.5%,13.7%,52.6 Mbps
+2025-08-26T22:19:45.966659,heartbeat,System alive - heartbeat #73,2,True,1,50,1756226985.966666,46.5%,19.4%,30.7 Mbps
+2025-08-26T22:20:15.970133,heartbeat,System alive - heartbeat #74,2,True,1,50,1756227015.970148,20.4%,12.3%,54.3 Mbps
+2025-08-26T22:20:45.974289,heartbeat,System alive - heartbeat #75,2,True,1,50,1756227045.974301,20.5%,26.1%,87.2 Mbps
+2025-08-26T22:21:15.978755,heartbeat,System alive - heartbeat #76,2,True,1,51,1756227075.9787712,67.4%,16.5%,65.1 Mbps
+2025-08-26T22:21:45.983355,heartbeat,System alive - heartbeat #77,2,True,1,52,1756227105.9833698,58.0%,12.3%,89.1 Mbps
+2025-08-26T22:22:15.987951,heartbeat,System alive - heartbeat #78,2,True,1,52,1756227135.987963,68.2%,20.3%,24.2 Mbps
+2025-08-26T22:22:45.994027,heartbeat,System alive - heartbeat #79,2,True,1,52,1756227165.994039,56.9%,36.4%,76.8 Mbps
+2025-08-26T22:23:16.000414,heartbeat,System alive - heartbeat #80,2,True,1,54,1756227196.0004284,40.5%,18.5%,68.9 Mbps
+2025-08-26T22:23:46.004824,heartbeat,System alive - heartbeat #81,2,True,1,54,1756227226.004837,57.0%,37.0%,50.1 Mbps
+2025-08-26T22:24:16.009035,heartbeat,System alive - heartbeat #82,2,True,1,54,1756227256.0090504,49.3%,14.9%,42.1 Mbps
+2025-08-26T22:24:46.013515,heartbeat,System alive - heartbeat #83,2,True,1,54,1756227286.0135329,79.2%,24.0%,52.8 Mbps
+2025-08-26T22:25:16.018304,heartbeat,System alive - heartbeat #84,2,True,1,54,1756227316.0183158,28.8%,25.0%,24.1 Mbps
+2025-08-26T22:25:46.022658,heartbeat,System alive - heartbeat #85,2,True,1,54,1756227346.0226755,62.2%,25.8%,33.9 Mbps
+2025-08-26T22:26:16.027292,heartbeat,System alive - heartbeat #86,2,True,1,54,1756227376.027304,53.5%,8.4%,4.5 Mbps
+2025-08-26T22:26:46.031061,heartbeat,System alive - heartbeat #87,2,True,1,55,1756227406.0310764,23.3%,36.2%,18.0 Mbps
+2025-08-26T22:27:16.035780,heartbeat,System alive - heartbeat #88,2,True,1,55,1756227436.0357969,55.8%,29.8%,39.2 Mbps
+2025-08-26T22:27:46.039862,heartbeat,System alive - heartbeat #89,2,True,1,56,1756227466.0398734,73.7%,15.2%,9.3 Mbps
+2025-08-26T22:28:16.044467,heartbeat,System alive - heartbeat #90,2,True,1,56,1756227496.044487,42.7%,33.5%,25.3 Mbps
+2025-08-26T22:28:46.050825,heartbeat,System alive - heartbeat #91,2,True,1,57,1756227526.0508413,70.5%,16.6%,74.3 Mbps
+2025-08-26T22:29:16.055531,heartbeat,System alive - heartbeat #92,2,True,1,58,1756227556.055546,61.8%,32.5%,70.5 Mbps
+2025-08-26T22:29:46.059996,heartbeat,System alive - heartbeat #93,2,True,1,59,1756227586.060007,57.7%,16.8%,85.0 Mbps
+2025-08-26T22:30:16.064469,heartbeat,System alive - heartbeat #94,2,True,1,61,1756227616.0644877,21.8%,16.3%,38.2 Mbps
+2025-08-26T22:30:46.069878,heartbeat,System alive - heartbeat #95,2,True,1,61,1756227646.0698957,58.3%,9.0%,93.1 Mbps
+2025-08-26T22:31:16.075618,heartbeat,System alive - heartbeat #96,2,True,1,61,1756227676.0756376,75.2%,13.6%,90.8 Mbps
+2025-08-26T22:31:46.080107,heartbeat,System alive - heartbeat #97,2,True,1,62,1756227706.080121,75.0%,7.1%,94.2 Mbps
+2025-08-26T22:32:16.083710,heartbeat,System alive - heartbeat #98,2,True,1,62,1756227736.0837226,72.5%,7.6%,26.5 Mbps
+2025-08-26T22:32:46.087570,heartbeat,System alive - heartbeat #99,2,True,1,62,1756227766.0875788,30.8%,36.9%,12.0 Mbps
+2025-08-26T22:33:16.091226,heartbeat,System alive - heartbeat #100,2,True,1,62,1756227796.0912387,51.6%,18.8%,72.7 Mbps
+2025-08-26T22:33:46.095713,heartbeat,System alive - heartbeat #101,2,True,1,62,1756227826.0957255,50.9%,35.3%,47.5 Mbps
+2025-08-26T22:34:16.099846,heartbeat,System alive - heartbeat #102,2,True,1,64,1756227856.0998588,36.7%,33.2%,13.0 Mbps
+2025-08-26T22:34:46.104443,heartbeat,System alive - heartbeat #103,2,True,1,65,1756227886.10446,73.7%,38.0%,46.3 Mbps
+2025-08-26T22:35:16.108720,heartbeat,System alive - heartbeat #104,2,True,1,65,1756227916.1087315,24.1%,32.0%,43.8 Mbps
+2025-08-26T22:35:46.112964,heartbeat,System alive - heartbeat #105,2,True,1,65,1756227946.1129785,63.1%,6.0%,59.6 Mbps
+2025-08-26T22:36:16.117486,heartbeat,System alive - heartbeat #106,2,True,1,65,1756227976.1174986,53.9%,22.2%,26.7 Mbps
+2025-08-26T22:36:46.121706,heartbeat,System alive - heartbeat #107,2,True,1,65,1756228006.1217227,22.5%,22.9%,96.0 Mbps
+2025-08-26T22:37:16.126424,heartbeat,System alive - heartbeat #108,2,True,1,65,1756228036.126437,58.0%,19.9%,14.7 Mbps
+2025-08-26T22:37:46.131673,heartbeat,System alive - heartbeat #109,2,True,1,65,1756228066.13169,78.7%,12.9%,18.1 Mbps
+2025-08-26T22:38:16.136398,heartbeat,System alive - heartbeat #110,2,True,1,65,1756228096.1364095,45.7%,22.3%,82.6 Mbps
+2025-08-26T22:38:46.140789,heartbeat,System alive - heartbeat #111,2,True,1,65,1756228126.140799,43.2%,10.9%,85.1 Mbps
+2025-08-26T22:39:16.145068,heartbeat,System alive - heartbeat #112,2,True,1,65,1756228156.1450899,59.7%,39.6%,85.9 Mbps
+2025-08-26T22:39:46.152283,heartbeat,System alive - heartbeat #113,2,True,1,65,1756228186.1522985,58.9%,11.5%,10.5 Mbps
+2025-08-26T22:40:16.157249,heartbeat,System alive - heartbeat #114,2,True,1,65,1756228216.1572664,45.9%,39.9%,68.4 Mbps
+2025-08-26T22:40:46.163518,heartbeat,System alive - heartbeat #115,2,True,1,65,1756228246.1635363,77.2%,29.1%,28.4 Mbps
+2025-08-26T22:41:16.168268,heartbeat,System alive - heartbeat #116,2,True,1,66,1756228276.1683033,26.0%,16.6%,31.9 Mbps
+2025-08-26T22:41:46.172577,heartbeat,System alive - heartbeat #117,2,True,1,66,1756228306.1725929,47.8%,39.8%,48.3 Mbps
+2025-08-26T22:42:16.177137,heartbeat,System alive - heartbeat #118,2,True,1,67,1756228336.1771479,44.7%,25.4%,12.6 Mbps
+2025-08-26T22:42:46.181631,heartbeat,System alive - heartbeat #119,2,True,1,67,1756228366.1816428,29.0%,9.2%,64.9 Mbps
+2025-08-26T22:43:16.185502,heartbeat,System alive - heartbeat #120,2,True,1,67,1756228396.1855183,59.1%,18.2%,83.8 Mbps
+2025-08-26T22:43:46.190005,heartbeat,System alive - heartbeat #121,2,True,1,67,1756228426.1900225,65.7%,29.3%,97.7 Mbps
+2025-08-26T22:44:16.195447,heartbeat,System alive - heartbeat #122,2,True,1,67,1756228456.195459,72.4%,30.5%,99.3 Mbps
+2025-08-26T22:44:46.200476,heartbeat,System alive - heartbeat #123,2,True,1,68,1756228486.2004924,64.2%,22.4%,59.8 Mbps
+2025-08-26T22:45:16.205191,heartbeat,System alive - heartbeat #124,2,True,1,68,1756228516.2052083,52.3%,25.3%,31.3 Mbps
+2025-08-26T22:45:46.210137,heartbeat,System alive - heartbeat #125,2,True,1,68,1756228546.2101536,38.4%,22.7%,35.0 Mbps
+2025-08-26T22:46:16.214189,heartbeat,System alive - heartbeat #126,2,True,1,71,1756228576.214204,39.8%,22.2%,25.1 Mbps
+2025-08-26T22:46:46.219264,heartbeat,System alive - heartbeat #127,2,True,1,71,1756228606.2192776,79.4%,14.0%,62.8 Mbps
+2025-08-26T22:47:16.223855,heartbeat,System alive - heartbeat #128,2,True,1,72,1756228636.2238662,28.4%,18.8%,5.1 Mbps
+2025-08-26T22:47:46.228378,heartbeat,System alive - heartbeat #129,2,True,1,72,1756228666.228395,76.9%,7.2%,17.1 Mbps
+2025-08-26T22:48:16.234618,heartbeat,System alive - heartbeat #130,2,True,1,72,1756228696.2346337,60.9%,24.5%,73.0 Mbps
+2025-08-26T22:48:46.240139,heartbeat,System alive - heartbeat #131,2,True,1,72,1756228726.2401474,61.7%,27.7%,68.6 Mbps
+2025-08-26T22:49:16.244901,heartbeat,System alive - heartbeat #132,2,True,1,73,1756228756.2449174,30.3%,32.5%,28.1 Mbps
+2025-08-26T22:49:46.249502,heartbeat,System alive - heartbeat #133,2,True,1,73,1756228786.249519,48.3%,6.3%,19.0 Mbps
+2025-08-26T22:50:16.254337,heartbeat,System alive - heartbeat #134,2,True,1,73,1756228816.2543523,20.2%,39.7%,56.3 Mbps
+2025-08-26T22:50:46.258556,heartbeat,System alive - heartbeat #135,2,True,1,74,1756228846.2585735,65.6%,5.5%,57.7 Mbps
+2025-08-26T22:51:16.263247,heartbeat,System alive - heartbeat #136,2,True,1,74,1756228876.2632618,70.8%,6.7%,84.7 Mbps
+2025-08-26T22:51:46.267688,heartbeat,System alive - heartbeat #137,2,True,1,74,1756228906.267703,44.5%,23.6%,48.1 Mbps
+2025-08-26T22:52:16.272502,heartbeat,System alive - heartbeat #138,2,True,1,74,1756228936.2725184,51.5%,31.3%,32.0 Mbps
+2025-08-26T22:52:46.276908,heartbeat,System alive - heartbeat #139,2,True,1,74,1756228966.2769248,26.6%,5.1%,43.8 Mbps
+2025-08-26T22:53:16.282151,heartbeat,System alive - heartbeat #140,2,True,1,74,1756228996.2821624,31.3%,35.0%,92.8 Mbps
+2025-08-26T22:53:46.286676,heartbeat,System alive - heartbeat #141,2,True,1,75,1756229026.286693,50.9%,21.9%,93.6 Mbps
+2025-08-26T22:54:16.290671,heartbeat,System alive - heartbeat #142,2,True,1,75,1756229056.2906828,45.7%,34.5%,24.0 Mbps
+2025-08-26T22:54:46.295135,heartbeat,System alive - heartbeat #143,2,True,1,75,1756229086.2951598,20.5%,25.0%,41.9 Mbps
+2025-08-26T22:55:16.299117,heartbeat,System alive - heartbeat #144,2,True,1,75,1756229116.2991323,64.3%,21.4%,92.5 Mbps
+2025-08-26T22:55:46.303524,heartbeat,System alive - heartbeat #145,2,True,1,75,1756229146.3035414,37.5%,22.5%,21.9 Mbps
+2025-08-26T22:56:16.307894,heartbeat,System alive - heartbeat #146,2,True,1,75,1756229176.307905,31.3%,14.2%,11.5 Mbps
+2025-08-26T22:56:46.312281,heartbeat,System alive - heartbeat #147,2,True,1,75,1756229206.3122933,76.3%,25.8%,20.6 Mbps
+2025-08-26T22:57:16.316882,heartbeat,System alive - heartbeat #148,2,True,1,78,1756229236.3169022,67.0%,33.7%,68.8 Mbps
+2025-08-26T22:57:46.322435,heartbeat,System alive - heartbeat #149,2,True,1,78,1756229266.3224485,65.2%,20.2%,67.7 Mbps
+2025-08-26T22:58:16.326374,heartbeat,System alive - heartbeat #150,2,True,1,78,1756229296.3263886,65.7%,11.5%,95.3 Mbps
+2025-08-26T22:58:46.330218,heartbeat,System alive - heartbeat #151,2,True,1,79,1756229326.3302324,79.5%,34.0%,60.8 Mbps
+2025-08-26T22:59:16.335506,heartbeat,System alive - heartbeat #152,2,True,1,79,1756229356.335534,70.0%,28.2%,90.6 Mbps
+2025-08-26T22:59:46.339051,heartbeat,System alive - heartbeat #153,2,True,1,80,1756229386.33906,65.4%,31.8%,30.3 Mbps
+2025-08-26T23:00:16.344233,heartbeat,System alive - heartbeat #154,2,True,1,80,1756229416.3442495,51.1%,24.5%,19.3 Mbps
+2025-08-26T23:00:46.348472,heartbeat,System alive - heartbeat #155,2,True,1,81,1756229446.348488,22.6%,21.8%,76.1 Mbps
+2025-08-26T23:01:16.353079,heartbeat,System alive - heartbeat #156,2,True,1,81,1756229476.3530903,55.3%,34.3%,52.0 Mbps
+2025-08-26T23:01:46.357484,heartbeat,System alive - heartbeat #157,2,True,1,81,1756229506.357501,53.6%,27.0%,59.9 Mbps
+2025-08-26T23:02:16.362465,heartbeat,System alive - heartbeat #158,2,True,1,81,1756229536.362476,22.5%,32.2%,1.7 Mbps
+2025-08-26T23:02:46.367058,heartbeat,System alive - heartbeat #159,2,True,1,81,1756229566.3670745,35.9%,12.5%,40.8 Mbps
+2025-08-26T23:03:16.371608,heartbeat,System alive - heartbeat #160,2,True,1,82,1756229596.3716218,43.0%,29.1%,93.8 Mbps
+2025-08-26T23:03:46.376085,heartbeat,System alive - heartbeat #161,2,True,1,83,1756229626.3760977,48.2%,14.3%,63.8 Mbps
+2025-08-26T23:04:16.380219,heartbeat,System alive - heartbeat #162,2,True,1,84,1756229656.380231,71.1%,9.5%,20.4 Mbps
+2025-08-26T23:04:46.385256,heartbeat,System alive - heartbeat #163,2,True,1,84,1756229686.3852727,41.7%,27.0%,82.5 Mbps
+2025-08-26T23:05:16.389696,heartbeat,System alive - heartbeat #164,2,True,1,85,1756229716.3897102,56.4%,37.4%,74.1 Mbps
+2025-08-26T23:05:46.393369,heartbeat,System alive - heartbeat #165,2,True,1,86,1756229746.393388,46.8%,17.2%,4.4 Mbps
+2025-08-26T23:06:16.397816,heartbeat,System alive - heartbeat #166,2,True,1,87,1756229776.3978283,50.3%,36.0%,30.8 Mbps
+2025-08-26T23:06:46.401669,heartbeat,System alive - heartbeat #167,2,True,1,88,1756229806.4016807,72.1%,5.6%,41.0 Mbps
+2025-08-26T23:07:16.406117,heartbeat,System alive - heartbeat #168,2,True,1,88,1756229836.406129,60.2%,21.8%,36.1 Mbps
+2025-08-26T23:07:46.409991,heartbeat,System alive - heartbeat #169,2,True,1,88,1756229866.4100063,59.5%,13.2%,88.9 Mbps
+2025-08-26T23:08:16.414724,heartbeat,System alive - heartbeat #170,2,True,1,88,1756229896.414736,46.9%,14.1%,61.3 Mbps
+2025-08-26T23:08:46.418878,heartbeat,System alive - heartbeat #171,2,True,1,88,1756229926.4188917,36.2%,11.0%,9.6 Mbps
+2025-08-26T23:09:16.425293,heartbeat,System alive - heartbeat #172,2,True,1,88,1756229956.4253087,64.5%,32.6%,8.7 Mbps
+2025-08-26T23:09:46.429831,heartbeat,System alive - heartbeat #173,2,True,1,88,1756229986.4298432,51.5%,39.8%,80.9 Mbps
+2025-08-26T23:10:16.434162,heartbeat,System alive - heartbeat #174,2,True,1,88,1756230016.4341743,79.8%,13.3%,52.8 Mbps
+2025-08-26T23:10:46.438407,heartbeat,System alive - heartbeat #175,2,True,1,88,1756230046.438422,23.4%,5.7%,92.7 Mbps
+2025-08-26T23:11:16.443446,heartbeat,System alive - heartbeat #176,2,True,1,88,1756230076.4434586,22.6%,14.0%,30.6 Mbps
+2025-08-26T23:11:46.447859,heartbeat,System alive - heartbeat #177,2,True,1,88,1756230106.4478703,25.4%,23.6%,49.8 Mbps
+2025-08-26T23:12:16.452732,heartbeat,System alive - heartbeat #178,2,True,1,88,1756230136.4527411,32.0%,9.5%,88.6 Mbps
+2025-08-26T23:12:46.456324,heartbeat,System alive - heartbeat #179,2,True,1,88,1756230166.4563355,32.3%,7.7%,10.1 Mbps
+2025-08-26T23:13:16.459748,heartbeat,System alive - heartbeat #180,2,True,1,88,1756230196.459761,29.4%,22.7%,80.6 Mbps
+2025-08-26T23:13:46.463687,heartbeat,System alive - heartbeat #181,2,True,1,89,1756230226.4637003,66.8%,18.4%,30.7 Mbps
+2025-08-26T23:14:16.468849,heartbeat,System alive - heartbeat #182,2,True,1,89,1756230256.4688604,72.1%,20.8%,17.7 Mbps
+2025-08-26T23:14:46.474059,heartbeat,System alive - heartbeat #183,2,True,1,89,1756230286.4740908,64.7%,20.6%,3.8 Mbps
+2025-08-26T23:15:16.477974,heartbeat,System alive - heartbeat #184,2,True,1,90,1756230316.4779859,32.4%,28.9%,58.1 Mbps
+2025-08-26T23:15:46.483081,heartbeat,System alive - heartbeat #185,2,True,1,93,1756230346.4830937,34.8%,28.5%,80.6 Mbps
+2025-08-26T23:16:16.487671,heartbeat,System alive - heartbeat #186,2,True,1,94,1756230376.4876852,50.9%,20.6%,26.3 Mbps
+2025-08-26T23:16:46.492439,heartbeat,System alive - heartbeat #187,2,True,1,96,1756230406.4924817,21.1%,5.2%,52.5 Mbps
+2025-08-26T23:17:16.498088,heartbeat,System alive - heartbeat #188,2,True,1,96,1756230436.4981155,39.0%,33.7%,83.7 Mbps
+2025-08-26T23:17:46.502936,heartbeat,System alive - heartbeat #189,2,True,1,96,1756230466.502956,54.3%,14.5%,50.7 Mbps
+2025-08-26T23:18:16.508074,heartbeat,System alive - heartbeat #190,2,True,1,97,1756230496.508092,73.7%,14.7%,55.2 Mbps
+2025-08-26T23:18:46.513297,heartbeat,System alive - heartbeat #191,2,True,1,97,1756230526.5133102,22.6%,23.5%,89.8 Mbps
+2025-08-26T23:19:16.517779,heartbeat,System alive - heartbeat #192,2,True,1,97,1756230556.5177915,35.1%,28.9%,25.4 Mbps
+2025-08-26T23:19:46.522894,heartbeat,System alive - heartbeat #193,2,True,1,98,1756230586.5229065,60.7%,20.4%,18.8 Mbps
+2025-08-26T23:20:16.527297,heartbeat,System alive - heartbeat #194,2,True,1,99,1756230616.5273116,51.6%,28.2%,57.6 Mbps
+2025-08-26T23:20:46.532917,heartbeat,System alive - heartbeat #195,2,True,1,99,1756230646.5329525,78.4%,15.6%,33.6 Mbps
+2025-08-26T23:21:16.537415,heartbeat,System alive - heartbeat #196,2,True,1,99,1756230676.53743,67.3%,29.6%,11.3 Mbps
+2025-08-26T23:21:46.542188,heartbeat,System alive - heartbeat #197,2,True,1,99,1756230706.5422053,26.4%,33.8%,34.2 Mbps
+2025-08-26T23:22:16.546735,heartbeat,System alive - heartbeat #198,2,True,1,99,1756230736.5467517,64.3%,10.8%,10.5 Mbps
+2025-08-26T23:22:46.551483,heartbeat,System alive - heartbeat #199,2,True,1,99,1756230766.5515008,24.1%,35.4%,11.9 Mbps
+2025-08-26T23:23:16.556655,heartbeat,System alive - heartbeat #200,2,True,1,99,1756230796.5566714,27.1%,21.5%,99.3 Mbps
+2025-08-26T23:23:46.561515,heartbeat,System alive - heartbeat #201,2,True,1,99,1756230826.5615356,25.2%,14.4%,78.1 Mbps
+2025-08-26T23:24:16.566331,heartbeat,System alive - heartbeat #202,2,True,1,99,1756230856.5663397,60.2%,16.1%,4.9 Mbps
+2025-08-26T23:24:46.570048,heartbeat,System alive - heartbeat #203,2,True,1,99,1756230886.5700598,29.7%,13.7%,66.0 Mbps
+2025-08-26T23:25:16.574870,heartbeat,System alive - heartbeat #204,2,True,1,99,1756230916.5748866,34.7%,14.1%,39.0 Mbps
+2025-08-26T23:25:46.578959,heartbeat,System alive - heartbeat #205,2,True,1,99,1756230946.5789738,35.1%,26.1%,25.3 Mbps
+2025-08-26T23:26:16.583647,heartbeat,System alive - heartbeat #206,2,True,1,99,1756230976.5836673,75.2%,25.4%,4.4 Mbps
+2025-08-26T23:26:46.587840,heartbeat,System alive - heartbeat #207,2,True,1,101,1756231006.587853,43.9%,36.9%,60.7 Mbps
+2025-08-26T23:27:16.594255,heartbeat,System alive - heartbeat #208,2,True,1,101,1756231036.594272,67.3%,31.9%,89.5 Mbps
+2025-08-26T23:27:46.599041,heartbeat,System alive - heartbeat #209,2,True,1,101,1756231066.5990548,21.0%,33.9%,95.4 Mbps
+2025-08-26T23:28:16.603466,heartbeat,System alive - heartbeat #210,2,True,1,101,1756231096.6034825,40.4%,8.8%,70.4 Mbps
+2025-08-26T23:28:46.610257,heartbeat,System alive - heartbeat #211,2,True,1,102,1756231126.6102738,78.1%,26.0%,22.9 Mbps
+2025-08-26T23:29:16.615219,heartbeat,System alive - heartbeat #212,2,True,1,102,1756231156.6152368,33.6%,30.9%,68.9 Mbps
+2025-08-26T23:29:46.619461,heartbeat,System alive - heartbeat #213,2,True,1,102,1756231186.6194808,58.3%,30.4%,61.3 Mbps
+2025-08-26T23:30:16.624541,heartbeat,System alive - heartbeat #214,2,True,1,103,1756231216.6245563,75.1%,7.9%,89.4 Mbps
+2025-08-26T23:30:46.629276,heartbeat,System alive - heartbeat #215,2,True,1,103,1756231246.629291,55.2%,34.2%,41.6 Mbps
+2025-08-26T23:31:16.633549,heartbeat,System alive - heartbeat #216,2,True,1,103,1756231276.6335607,33.1%,18.7%,30.1 Mbps
+2025-08-26T23:31:46.639064,heartbeat,System alive - heartbeat #217,2,True,1,104,1756231306.6390808,47.6%,11.7%,6.4 Mbps
+2025-08-26T23:32:16.644014,heartbeat,System alive - heartbeat #218,2,True,1,104,1756231336.6440287,70.3%,14.2%,36.6 Mbps
+2025-08-26T23:32:46.649067,heartbeat,System alive - heartbeat #219,2,True,1,104,1756231366.6490827,31.6%,28.2%,77.0 Mbps
+2025-08-26T23:33:16.653512,heartbeat,System alive - heartbeat #220,2,True,1,104,1756231396.6535327,62.2%,14.2%,38.8 Mbps
+2025-08-26T23:33:46.658532,heartbeat,System alive - heartbeat #221,2,True,1,104,1756231426.6585476,38.7%,7.0%,60.7 Mbps
+2025-08-26T23:34:16.665532,heartbeat,System alive - heartbeat #222,2,True,1,104,1756231456.6655395,55.9%,37.3%,55.8 Mbps
+2025-08-26T23:34:46.670377,heartbeat,System alive - heartbeat #223,2,True,1,104,1756231486.670393,36.3%,12.7%,84.8 Mbps
+2025-08-26T23:35:16.675106,heartbeat,System alive - heartbeat #224,2,True,1,104,1756231516.6751206,31.8%,19.9%,71.4 Mbps
+2025-08-26T23:35:46.679623,heartbeat,System alive - heartbeat #225,2,True,1,104,1756231546.6796393,73.5%,29.7%,98.8 Mbps
+2025-08-26T23:36:16.685144,heartbeat,System alive - heartbeat #226,2,True,1,104,1756231576.6851552,54.7%,37.2%,61.2 Mbps
+2025-08-26T23:36:46.689257,heartbeat,System alive - heartbeat #227,2,True,1,104,1756231606.6892939,21.5%,22.0%,5.0 Mbps
+2025-08-26T23:37:16.694520,heartbeat,System alive - heartbeat #228,2,True,1,104,1756231636.6945324,34.4%,33.4%,36.3 Mbps
+2025-08-26T23:37:46.700082,heartbeat,System alive - heartbeat #229,2,True,1,104,1756231666.7000985,56.5%,18.1%,89.7 Mbps
